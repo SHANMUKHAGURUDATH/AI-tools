@@ -1,4 +1,4 @@
-# ChatGPT Masterclass – Complete Feature Guide
+# ChatGPT Masterclass – Complete Feature Guide by Panangipalli Shanmukha GuruDath
 
 > **A technical deep dive into the ChatGPT ecosystem: AI models, tools, agents, automation, development, integrations and productivity.**
 
