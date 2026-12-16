@@ -1,0 +1,11 @@
+Our AI Mastery Journey:-
+We will explore:
+1.	AI Chatbots: ChatGPT, Claude, Gemini, Perplexity.
+2.	AI Models: GPT, Claude, Gemini, Llama, DeepSeek.
+3.	AI Automation: n8n, Make, Zapier.
+4.	AI Agents: Autonomous agents and agentic workflows.
+5.	AI Development: APIs, SDKs, MCP and integrations.
+6.	AI Productivity: Research, presentations, coding, writing.
+7.	AI Creation: Image, video, audio and website generators.
+8.	AI Plugins & Extensions: Discover useful integrations.
+9.	Free AI Tools: Find hidden gems and genuinely free alternatives.
