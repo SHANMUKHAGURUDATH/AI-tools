@@ -1,5 +1,4 @@
 # Microsoft Copilot Masterclass — Complete Technical Deep Dive by Panangipalli Shanmukha GuruDath
-### By Panangipalli Shanmukha GuruDath
 
 > A practical and technical guide to the Microsoft Copilot ecosystem: Microsoft Copilot, Microsoft 365 Copilot, Copilot Chat, GitHub Copilot, Copilot Studio, agents, Microsoft 365 integrations, Azure AI development, the Copilot APIs and SDKs, MCP, automation, security, and production deployment.
 
